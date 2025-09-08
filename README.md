@@ -41,17 +41,17 @@ Shortalytics is a modern, full-stack URL shortening web application that allows 
 ## 📸 Screenshots
 
 ### Landing Page
-![Landing Page](./screenshots/landing.png)
+![Landing Page](./url-shortener-fe/screenshots/landing.png)
 
 ### Dashboard
-![Dashboard](./screenshots/dashboard.png)
-![Dashboard](./screenshots/dashboard1.png)
+![Dashboard](./url-shortener-fe/screenshots/dashboard.png)
+![Dashboard](./url-shortener-fe/screenshots/dashboard1.png)
 
 ### URL Analytics
-![Analytics](./screenshots/analytics.png)
+![Analytics](./url-shortener-fe/screenshots/analytics.png)
 
 ### Login / Register
-![Login](./screenshots/login.png)
-![Register](./screenshots/register.png)
+![Login](./url-shortener-fe/screenshots/login.png)
+![Register](./url-shortener-fe/screenshots/register.png)
 
 ---
